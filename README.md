@@ -39,7 +39,7 @@
 
 ## 검증 (2026-12-31)
 
-- `python3 src/build.py && python3 src/verify.py` → **102 PASS / 0 FAIL**
+- `python3 src/build.py && python3 src/verify.py` → **103 PASS / 0 FAIL**
 - 독립 재계산(Python) vs 엔진(JS): 기준 조건 12개월 전 항목 + What-if 5조합 + 시나리오 3종 + 검산 예시표 2건 + 주간 4주 전망
 
 ## 데이터 기준
